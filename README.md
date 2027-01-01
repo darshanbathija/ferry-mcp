@@ -1,4 +1,6 @@
 # Ferry Phone MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-darshanbathija-ferry-mcp-3e10e0aa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-darshanbathija-ferry-mcp-3e10e0aa)
+
 
 Give your AI agent a real US or Canadian phone number. [Ferry](https://ferryphone.com/for-agents) is a remote MCP server: your agent can find a number, send texts, ring your phone to start a call, and search what was said.
 
