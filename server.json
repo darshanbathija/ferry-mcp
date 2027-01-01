@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ferryphone/ferry",
+  "title": "Ferry Phone",
+  "description": "Real US and Canadian phone numbers for AI agents: calls, texts, transcripts and summaries.",
+  "version": "2.0.0",
+  "websiteUrl": "https://ferryphone.com/for-agents",
+  "icons": [{ "src": "https://ferryphone.com/assets/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://api.ferryphone.com/mcp" }]
+}

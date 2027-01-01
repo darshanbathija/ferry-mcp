@@ -1,0 +1,85 @@
+{
+  "identifier": "ferry-phone",
+  "name": "Ferry Phone",
+  "version": "2.0.0",
+  "author": "Ferry Phone",
+  "authorUrl": "https://ferryphone.com",
+  "category": "business",
+  "description": "Real US and Canadian phone numbers for AI agents: find a number, send texts, start calls and search what was said. The owner approves purchases, and there is no AI voice.",
+  "homepage": "https://ferryphone.com/for-agents",
+  "icon": "https://ferryphone.com/assets/icon-512.png",
+  "cloudEndpoint": "https://api.ferryphone.com/mcp",
+  "tags": [
+    "phone",
+    "sms",
+    "calls",
+    "voip",
+    "communication"
+  ],
+  "tools": [
+    {
+      "name": "get_account",
+      "description": "Your numbers, each number's credit left this month, your balance and limits"
+    },
+    {
+      "name": "get_pricing",
+      "description": "The current pay-as-you-go prices"
+    },
+    {
+      "name": "search_available_numbers",
+      "description": "Find a US or Canadian number by area code, city or digits"
+    },
+    {
+      "name": "buy_number",
+      "description": "Ask to buy a number"
+    },
+    {
+      "name": "get_request",
+      "description": "See if you approved a request"
+    },
+    {
+      "name": "get_funds_link",
+      "description": "The page where you add funds"
+    },
+    {
+      "name": "get_usage",
+      "description": "Charges on your balance"
+    },
+    {
+      "name": "update_number",
+      "description": "Change the name, voicemail greeting or call forwarding"
+    },
+    {
+      "name": "release_number",
+      "description": "Ask to give a number up for good"
+    },
+    {
+      "name": "send_text",
+      "description": "Send a text"
+    },
+    {
+      "name": "list_texts",
+      "description": "Read texts"
+    },
+    {
+      "name": "start_call",
+      "description": "Ring your US, Canadian or UK mobile, then connect you to someone"
+    },
+    {
+      "name": "list_recent_calls",
+      "description": "Your latest calls"
+    },
+    {
+      "name": "search_calls",
+      "description": "Search what was said on calls"
+    },
+    {
+      "name": "get_call_summary",
+      "description": "The notes from one call"
+    },
+    {
+      "name": "get_transcript",
+      "description": "One call, written out"
+    }
+  ]
+}
